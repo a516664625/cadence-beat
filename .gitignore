@@ -1,0 +1,16 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might contain sensitive information
+*.key
+*.pem
+
+# Local server config or temporary files
+.vscode/
+.idea/
+*.log
